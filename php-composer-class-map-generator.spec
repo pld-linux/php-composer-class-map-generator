@@ -1,12 +1,12 @@
 %define		pkgname	class-map-generator
 Summary:	Utilities to scan PHP code and generate class maps
 Name:		php-composer-%{pkgname}
-Version:	1.7.2
+Version:	1.7.3
 Release:	1
 License:	MIT
 Group:		Development/Libraries
 Source0:	https://github.com/composer/class-map-generator/archive/%{version}/%{pkgname}-%{version}.tar.gz
-# Source0-md5:	a8fd604d8df945aa9b0b7701495b9eea
+# Source0-md5:	6179e4a9fee40c46f24a9b500cdcfbce
 URL:		https://github.com/composer/class-map-generator
 Requires:	php(core) >= 7.2
 Requires:	php(pcre)
